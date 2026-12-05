@@ -1,0 +1,45 @@
+# ML Repository Hygiene - Never commit these
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.pickle
+*.pkl
+*.h5
+*.hdf5
+*.caffemodel
+*.weights.*
+*.bin
+*.index
+*.faiss
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+.coverage
+.env
+.env.*
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PyTest
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Cattle Biometric specific
+checkpoints/
